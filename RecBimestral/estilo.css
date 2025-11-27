@@ -1,0 +1,13 @@
+html {
+    border: 2px solid #333;
+    background-color: #f0f8ff;
+    padding: 20px;
+    margin-top: 30px;
+    width: 600px;
+}
+
+p {
+    font-size: 1.2em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2a2a2a;
+}
